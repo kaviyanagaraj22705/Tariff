@@ -1,0 +1,56 @@
+[
+  {
+    "contract_id": "CT-SZB-2024",
+    "supplier_id": "SUP-1001",
+    "title": "Supply Agreement Shenzhen Brightway Electronics Co., Ltd",
+    "effective_date": "2024-01-01",
+    "file": "contracts/CT-SZB-2024.pdf",
+    "is_amendment": false,
+    "parent_contract_id": null
+  },
+  {
+    "contract_id": "CT-RHM-2023",
+    "supplier_id": "SUP-1002",
+    "title": "Supply Agreement Rhein-Mach GmbH",
+    "effective_date": "2024-01-01",
+    "file": "contracts/CT-RHM-2023.pdf",
+    "is_amendment": false,
+    "parent_contract_id": null
+  },
+  {
+    "contract_id": "CT-PRP-2024",
+    "supplier_id": "SUP-1003",
+    "title": "Supply Agreement Pacific Rim Polymers Pte Ltd",
+    "effective_date": "2024-01-01",
+    "file": "contracts/CT-PRP-2024.pdf",
+    "is_amendment": false,
+    "parent_contract_id": null
+  },
+  {
+    "contract_id": "CT-NSW-2023",
+    "supplier_id": "SUP-1004",
+    "title": "Supply Agreement Nordic Steelworks AB",
+    "effective_date": "2024-01-01",
+    "file": "contracts/CT-NSW-2023.pdf",
+    "is_amendment": false,
+    "parent_contract_id": null
+  },
+  {
+    "contract_id": "CT-NSW-2023-A1",
+    "supplier_id": "SUP-1004",
+    "title": "Amendment No. 1 - Duty Refunds",
+    "effective_date": "2025-04-01",
+    "file": "contracts/CT-NSW-2023-A1.pdf",
+    "is_amendment": true,
+    "parent_contract_id": "CT-NSW-2023"
+  },
+  {
+    "contract_id": "CT-LTI-2024",
+    "supplier_id": "SUP-1005",
+    "title": "Supply Agreement Lakshmi Textile Imports Pvt Ltd",
+    "effective_date": "2024-01-01",
+    "file": "contracts/CT-LTI-2024.pdf",
+    "is_amendment": false,
+    "parent_contract_id": null
+  }
+]

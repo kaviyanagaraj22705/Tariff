@@ -1,0 +1,23 @@
+From: accounts@prp.example
+To: ap@buyer.example
+Date: 2026-04-15
+Subject: Duty refund notification PRP-CR-26-0042
+
+Dear Valued Customer,
+
+We are writing to inform you that the customs authority has processed a refund of import
+duties previously paid on goods supplied to you.
+
+Refund reference: PRP-CR-26-0042
+Supplier ID: SUP-1003
+
+Items covered:
+1) PO 4500003007 | Material MAT-3101 | Qty 100 | Refund INR 1,100.00
+
+Total refund received: INR 1,100.00
+
+Please let us know how you would like to proceed.
+
+Regards,
+Accounts Receivable
+Pacific Rim Polymers Pte Ltd

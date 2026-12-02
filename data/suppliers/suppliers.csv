@@ -1,0 +1,6 @@
+supplier_id,name,country,aliases,payment_terms
+SUP-1001,"Shenzhen Brightway Electronics Co., Ltd",China,Brightway Electronics|Shenzhen Brightway Electronics Co Ltd|SZ Brightway,Net 60
+SUP-1002,Rhein-Mach GmbH,Germany,Rhein Mach|RheinMach GmbH|Rhein-Mach Maschinenbau,Net 45
+SUP-1003,Pacific Rim Polymers Pte Ltd,Singapore,Pacific Rim Polymers|PRP Pte Ltd,Net 30
+SUP-1004,Nordic Steelworks AB,Sweden,Nordic Steel Works|Nordic Steelworks Aktiebolag|NSW AB,Net 60
+SUP-1005,Lakshmi Textile Imports Pvt Ltd,Bangladesh,LAKSHMI TEXTILE IMPORTS PVT LTD|Lakshmi Textiles Imports|Lakshmi Textile Imp.,Net 30

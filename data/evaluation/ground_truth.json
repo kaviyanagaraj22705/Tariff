@@ -1,0 +1,596 @@
+{
+  "explicit_charge_lines": [
+    [
+      "INV-SZB-2025-0004",
+      30
+    ],
+    [
+      "INV-SZB-2025-0005",
+      30
+    ],
+    [
+      "INV-SZB-2025-0006",
+      30
+    ],
+    [
+      "INV-SZB-2025-0007",
+      30
+    ],
+    [
+      "INV-SZB-2025-0008",
+      30
+    ],
+    [
+      "INV-SZB-2025-0009",
+      30
+    ],
+    [
+      "INV-SZB-2025-0010",
+      30
+    ],
+    [
+      "LTI000006",
+      30
+    ],
+    [
+      "LTI000008",
+      30
+    ]
+  ],
+  "hidden_charge_lines": [
+    [
+      "RHM/RE/2025/004",
+      30
+    ],
+    [
+      "RHM/RE/2025/005",
+      30
+    ],
+    [
+      "RHM/RE/2025/006",
+      30
+    ],
+    [
+      "RHM/RE/2025/007",
+      30
+    ],
+    [
+      "RHM/RE/2025/008",
+      30
+    ],
+    [
+      "RHM/RE/2025/009",
+      30
+    ]
+  ],
+  "decoy_charge_lines": [
+    [
+      "INV-SZB-2025-0002",
+      30
+    ],
+    [
+      "RHM/RE/2025/002",
+      30
+    ],
+    [
+      "PRP-00002-25",
+      30
+    ],
+    [
+      "NSW-INV-25-0002",
+      30
+    ],
+    [
+      "LTI000002",
+      30
+    ]
+  ],
+  "ddp_invoices": [
+    "PRP-00001-25",
+    "PRP-00002-25",
+    "PRP-00003-25",
+    "PRP-00004-25",
+    "PRP-00005-25",
+    "PRP-00006-25",
+    "PRP-00007-25",
+    "PRP-00008-25",
+    "PRP-00009-25",
+    "PRP-00010-25"
+  ],
+  "anomaly_lines": [
+    [
+      "PRP-00004-25",
+      10
+    ],
+    [
+      "PRP-00004-25",
+      20
+    ],
+    [
+      "PRP-00005-25",
+      10
+    ],
+    [
+      "PRP-00005-25",
+      20
+    ],
+    [
+      "PRP-00006-25",
+      10
+    ],
+    [
+      "PRP-00006-25",
+      20
+    ],
+    [
+      "PRP-00007-25",
+      10
+    ],
+    [
+      "PRP-00007-25",
+      20
+    ],
+    [
+      "PRP-00008-25",
+      10
+    ],
+    [
+      "PRP-00008-25",
+      20
+    ],
+    [
+      "PRP-00009-25",
+      10
+    ],
+    [
+      "PRP-00009-25",
+      20
+    ],
+    [
+      "PRP-00010-25",
+      10
+    ],
+    [
+      "NSW-INV-25-0005",
+      10
+    ],
+    [
+      "NSW-INV-25-0005",
+      20
+    ],
+    [
+      "NSW-INV-25-0006",
+      10
+    ],
+    [
+      "NSW-INV-25-0006",
+      20
+    ],
+    [
+      "NSW-INV-25-0007",
+      10
+    ],
+    [
+      "NSW-INV-25-0007",
+      20
+    ],
+    [
+      "NSW-INV-25-0008",
+      10
+    ],
+    [
+      "NSW-INV-25-0008",
+      20
+    ],
+    [
+      "NSW-INV-25-0009",
+      10
+    ],
+    [
+      "NSW-INV-25-0009",
+      20
+    ],
+    [
+      "NSW-INV-25-0010",
+      10
+    ]
+  ],
+  "no_evidence_lines": [
+    [
+      "INV-SZB-2025-0001",
+      10
+    ],
+    [
+      "INV-SZB-2025-0002",
+      10
+    ],
+    [
+      "INV-SZB-2025-0002",
+      20
+    ],
+    [
+      "INV-SZB-2025-0003",
+      10
+    ],
+    [
+      "INV-SZB-2025-0003",
+      20
+    ],
+    [
+      "INV-SZB-2025-0004",
+      10
+    ],
+    [
+      "INV-SZB-2025-0004",
+      20
+    ],
+    [
+      "INV-SZB-2025-0005",
+      10
+    ],
+    [
+      "INV-SZB-2025-0005",
+      20
+    ],
+    [
+      "INV-SZB-2025-0006",
+      10
+    ],
+    [
+      "INV-SZB-2025-0006",
+      20
+    ],
+    [
+      "INV-SZB-2025-0007",
+      10
+    ],
+    [
+      "INV-SZB-2025-0007",
+      20
+    ],
+    [
+      "INV-SZB-2025-0008",
+      10
+    ],
+    [
+      "INV-SZB-2025-0008",
+      20
+    ],
+    [
+      "INV-SZB-2025-0009",
+      10
+    ],
+    [
+      "INV-SZB-2025-0009",
+      20
+    ],
+    [
+      "INV-SZB-2025-0010",
+      10
+    ],
+    [
+      "RHM/RE/2025/001",
+      10
+    ],
+    [
+      "RHM/RE/2025/002",
+      10
+    ],
+    [
+      "RHM/RE/2025/002",
+      20
+    ],
+    [
+      "RHM/RE/2025/003",
+      10
+    ],
+    [
+      "RHM/RE/2025/003",
+      20
+    ],
+    [
+      "RHM/RE/2025/004",
+      10
+    ],
+    [
+      "RHM/RE/2025/004",
+      20
+    ],
+    [
+      "RHM/RE/2025/005",
+      10
+    ],
+    [
+      "RHM/RE/2025/005",
+      20
+    ],
+    [
+      "RHM/RE/2025/006",
+      10
+    ],
+    [
+      "RHM/RE/2025/006",
+      20
+    ],
+    [
+      "RHM/RE/2025/007",
+      10
+    ],
+    [
+      "RHM/RE/2025/007",
+      20
+    ],
+    [
+      "RHM/RE/2025/008",
+      10
+    ],
+    [
+      "RHM/RE/2025/008",
+      20
+    ],
+    [
+      "RHM/RE/2025/009",
+      10
+    ],
+    [
+      "RHM/RE/2025/009",
+      20
+    ],
+    [
+      "RHM/RE/2025/010",
+      10
+    ],
+    [
+      "NSW-INV-25-0001",
+      10
+    ],
+    [
+      "NSW-INV-25-0002",
+      10
+    ],
+    [
+      "NSW-INV-25-0002",
+      20
+    ],
+    [
+      "NSW-INV-25-0003",
+      10
+    ],
+    [
+      "NSW-INV-25-0003",
+      20
+    ],
+    [
+      "NSW-INV-25-0004",
+      10
+    ],
+    [
+      "NSW-INV-25-0004",
+      20
+    ],
+    [
+      "LTI000001",
+      10
+    ],
+    [
+      "LTI000002",
+      10
+    ],
+    [
+      "LTI000002",
+      20
+    ],
+    [
+      "LTI000003",
+      10
+    ],
+    [
+      "LTI000003",
+      20
+    ],
+    [
+      "LTI000004",
+      10
+    ],
+    [
+      "LTI000004",
+      20
+    ],
+    [
+      "LTI000005",
+      10
+    ],
+    [
+      "LTI000005",
+      20
+    ],
+    [
+      "LTI000006",
+      10
+    ],
+    [
+      "LTI000006",
+      20
+    ],
+    [
+      "LTI000007",
+      10
+    ],
+    [
+      "LTI000007",
+      20
+    ],
+    [
+      "LTI000008",
+      10
+    ],
+    [
+      "LTI000008",
+      20
+    ],
+    [
+      "LTI000009",
+      10
+    ],
+    [
+      "LTI000009",
+      20
+    ],
+    [
+      "LTI000010",
+      10
+    ]
+  ],
+  "notices": {
+    "RN-SZB-001": {
+      "file": "refund_notifications/RN-SZB-001.eml",
+      "supplier_id": "SUP-1001",
+      "ref": "TR-2025-0417",
+      "total": "2000.00",
+      "expect": [
+        {
+          "invoice_no": "INV-SZB-2025-0004",
+          "line_no": 10,
+          "status": "EXACT"
+        }
+      ]
+    },
+    "RN-SZB-002": {
+      "file": "refund_notifications/RN-SZB-002.eml",
+      "supplier_id": "SUP-1001",
+      "ref": "TR-2025-0533",
+      "total": "2238.88",
+      "expect": [
+        {
+          "invoice_no": "INV-SZB-2025-0006",
+          "line_no": 10,
+          "status": "STRONG"
+        }
+      ]
+    },
+    "RN-RHM-001": {
+      "file": "refund_notifications/RN-RHM-001.eml",
+      "supplier_id": "SUP-1002",
+      "ref": "RHM-ZR-2026-114",
+      "total": "898.44",
+      "expect": [
+        {
+          "invoice_no": "RHM/RE/2025/006",
+          "line_no": 10,
+          "status": "EXACT"
+        }
+      ]
+    },
+    "RN-RHM-002": {
+      "file": "refund_notifications/RN-RHM-002.txt",
+      "supplier_id": "SUP-1002",
+      "ref": "RHM-ZR-2026-201",
+      "total": "1800.00",
+      "expect": [
+        {
+          "invoice_no": null,
+          "line_no": null,
+          "status": "AMBIGUOUS"
+        }
+      ]
+    },
+    "RN-PRP-001": {
+      "file": "refund_notifications/RN-PRP-001.txt",
+      "supplier_id": "SUP-1003",
+      "ref": "PRP-CR-26-0042",
+      "total": "1100.00",
+      "expect": [
+        {
+          "invoice_no": "PRP-00007-25",
+          "line_no": 10,
+          "status": "STRONG"
+        }
+      ]
+    },
+    "RN-NSW-001": {
+      "file": "refund_notifications/RN-NSW-001.eml",
+      "supplier_id": "SUP-1004",
+      "ref": "NSW-DUTY-2026-07",
+      "total": "2725.10",
+      "expect": [
+        {
+          "invoice_no": "NSW-INV-25-0005",
+          "line_no": 10,
+          "status": "EXACT"
+        },
+        {
+          "invoice_no": "NSW-INV-25-0007",
+          "line_no": 10,
+          "status": "EXACT"
+        },
+        {
+          "invoice_no": "NSW-INV-25-0009",
+          "line_no": 10,
+          "status": "EXACT"
+        }
+      ]
+    },
+    "RN-LTI-001": {
+      "file": "refund_notifications/RN-LTI-001.txt",
+      "supplier_id": "SUP-1005",
+      "ref": "DB-77/2026",
+      "total": null,
+      "expect": [
+        {
+          "invoice_no": null,
+          "line_no": null,
+          "status": "NO_MATCH"
+        }
+      ]
+    }
+  },
+  "clauses": {
+    "CT-SZB-2024": {
+      "category": "EXPLICIT_REFUND_SHARING",
+      "pct": "80",
+      "section": "9.3",
+      "page": 3
+    },
+    "CT-RHM-2023": {
+      "category": "PRICE_ADJUSTMENT",
+      "pct": null,
+      "section": "7.2",
+      "page": 2
+    },
+    "CT-PRP-2024": {
+      "category": "NO_REFUND_SHARING_FOUND",
+      "pct": null,
+      "section": null,
+      "page": null
+    },
+    "CT-NSW-2023": {
+      "category": "EXPLICIT_REFUND_SHARING",
+      "pct": "40",
+      "section": "11.2",
+      "page": 3
+    },
+    "CT-NSW-2023-A1": {
+      "category": "CONDITIONAL_REFUND_SHARING",
+      "pct": "50",
+      "section": "1.1",
+      "page": 1
+    },
+    "CT-LTI-2024": {
+      "category": "AMBIGUOUS",
+      "pct": null,
+      "section": "8.4",
+      "page": 2
+    }
+  },
+  "demo": {
+    "supplier_id": "SUP-1001",
+    "invoice_no": "INV-SZB-2025-0004",
+    "po_number": "4500001004",
+    "tariff": "2500.00",
+    "supplier_refund": "2000.00",
+    "pct": "80",
+    "prior_credit": "200.00",
+    "potential_recovery": "1400.00",
+    "entitlement": "1600.00"
+  }
+}

@@ -1,0 +1,33 @@
+From: accounts@nsw.example
+To: ap@buyer.example
+Date: Wed, 20 May 2026 10:30:00 +0000
+Subject: Customs duty refund notification - NSW-DUTY-2026-07
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Valued Customer,
+
+We are writing to inform you that the customs authority has processed a refun=
+d of import
+duties previously paid on goods supplied to you.
+
+Refund reference: NSW-DUTY-2026-07
+Contract: CT-NSW-2023
+Supplier ID: SUP-1004
+
+Items covered:
+1) Invoice NSW-INV-25-0005 | PO 4500004005 | Material MAT-4102 | Qty 50 | Ref=
+und INR 702.80
+2) Invoice NSW-INV-25-0007 | PO 4500004007 | Material MAT-4101 | Qty 100 | Re=
+fund INR 1,653.05
+3) Invoice NSW-INV-25-0009 | PO 4500004009 | Material MAT-4103 | Qty 50 | Ref=
+und INR 369.25
+
+Total refund received: INR 2,725.10
+
+Please let us know how you would like to proceed.
+
+Regards,
+Accounts Receivable
+Nordic Steelworks AB

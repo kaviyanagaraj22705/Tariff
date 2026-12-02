@@ -1,0 +1,27 @@
+From: accounts@szb.example
+To: ap@buyer.example
+Date: Thu, 02 Apr 2026 10:30:00 +0000
+Subject: Customs duty refund notification - TR-2025-0533
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Valued Customer,
+
+We are writing to inform you that the customs authority has processed a refun=
+d of import
+duties previously paid on goods supplied to you.
+
+Refund reference: TR-2025-0533
+Supplier ID: SUP-1001
+
+Items covered:
+1) PO 4500001006 | Material MAT-1103 | Qty 250 | Refund INR 2,238.88
+
+Total refund received: INR 2,238.88
+
+Please let us know how you would like to proceed.
+
+Regards,
+Accounts Receivable
+Shenzhen Brightway Electronics Co., Ltd

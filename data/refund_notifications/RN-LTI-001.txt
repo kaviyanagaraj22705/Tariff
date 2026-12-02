@@ -1,0 +1,15 @@
+From: accounts@lti.example
+To: ap@buyer.example
+Date: 2026-06-03
+Subject: Duty refund notification DB-77/2026
+
+Dear Valued Customer,
+
+Reference: DB-77/2026
+We have recently received a partial refund of duties on some of your recent orders.
+A portion may be passed on to you in due course. Please contact our accounts team
+to discuss.
+
+Regards,
+Accounts Receivable
+LAKSHMI TEXTILE IMPORTS PVT LTD

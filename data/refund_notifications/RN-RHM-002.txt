@@ -1,0 +1,14 @@
+From: accounts@rhm.example
+To: ap@buyer.example
+Date: 2026-05-08
+Subject: Duty refund notification RHM-ZR-2026-201
+
+Dear Valued Customer,
+
+Refund reference: RHM-ZR-2026-201
+We have received a customs duty refund of INR 1,800.00 in respect of MAT-2102 supplied to you during 01 April 2025 to 30 June 2025.
+We have not itemised the refund by invoice. Kindly review your records.
+
+Regards,
+Accounts Receivable
+Rhein-Mach GmbH
