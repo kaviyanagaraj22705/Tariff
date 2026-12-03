@@ -9,6 +9,11 @@ if d["invoices_analysed"] == 0:
     st.info("No data loaded yet. Go to Settings and run the pipeline on the sample dataset.", icon=":material/info:")
     st.stop()
 
+al = api.get("/alerts")["counts"]
+if al["high"] or al["medium"]:
+    st.warning(f"**{al['high']} high** and **{al['medium']} medium** priority items need attention. "
+               "Open **Alerts** in the sidebar.", icon=":material/notifications_active:")
+
 with st.container(horizontal=True):
     st.metric("Suppliers", d["suppliers"], border=True)
     st.metric("Purchase orders", d["purchase_orders"], border=True)
@@ -20,6 +25,15 @@ with st.container(horizontal=True):
     st.metric("Approved claim amount", inr(d["approved_amount"]), border=True)
     st.metric("Actual credit received", inr(d["credited"]), border=True)
     st.metric("Outstanding recovery", inr(d["outstanding"]), border=True, help="Approved amount not yet credited.")
+
+with st.container(border=True):
+    st.subheader("Recovery funnel")
+    funnel = pd.DataFrame({"INR": [d["potential_recovery"], d["approved_amount"], d["credited"], d["outstanding"]]},
+                          index=["Potential (calculated)", "Approved by a human", "Credit received", "Still outstanding"])
+    charts.bar(funnel, horizontal=True, height=220,
+               description="How much of the calculated recovery has been approved, actually credited, and is still outstanding.")
+    if d["potential_recovery"]:
+        st.caption(f"Recovered so far: **{d['credited'] / d['potential_recovery']:.0%}** of the potential recovery.")
 
 c1, c2 = st.columns(2)
 with c1:

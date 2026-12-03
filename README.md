@@ -111,6 +111,19 @@ recovery, Handling surcharge) and an unseen supplier name stay wrong by design. 
 works, not production accuracy. The real reviewer acceptance rate (approvals / decisions) is shown on the same tab once humans decide claims.
 Alias rules take effect at the next document ingestion (Reset and run pipeline); phrase rules apply on Reprocess.
 
+## US government announcement monitoring
+
+Page **Government announcements** (`backend/app/services/announcements/`, `backend/app/api/announcements.py`). Official sources only:
+Federal Register (public API) and CBP CSMS (ingested by official URL; CBP has no open listing feed). Hosts are allow-listed in code.
+An LLM (existing provider, with the same verbatim grounding checks as contract analysis; rules fallback) extracts refund programmes,
+HTS codes, countries, conditions, effective dates and deadlines. Each programme is compared with suppliers, materials, POs and invoices
+already in the database. Result = **potential relevance only** (STRONG: country plus HTS/category; POSSIBLE: one basis). It never
+marks anything eligible or received. Alerts are de-duplicated per announcement/programme/supplier, keep reviewer decisions across
+refreshes, and also appear on the main Alerts page. `POST /api/announcements/refresh` (`force: true` re-extracts stored items).
+`data/announcements/sample_announcements.json` holds three **synthetic**, clearly labelled test notices for offline demos.
+Known limits: the Federal Register full-text endpoint blocks automated clients, so only title/abstract/action/dates are read; many
+real notices name no country or HTS code and therefore match nothing.
+
 ## Layout
 
 `backend/app/{adapters,api,core,database,models,schemas,services,utils}` · `backend/tests` · `frontend/` (Phase 2) ·

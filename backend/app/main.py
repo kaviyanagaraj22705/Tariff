@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from fastapi import FastAPI
 
+from backend.app.api.alerts import router as alerts_router
+from backend.app.api.announcements import router as announcements_router
 from backend.app.api.routes import router
 from backend.app.api.workflow import router as workflow_router
 from backend.app.api.learning import router as learning_router
@@ -21,6 +23,8 @@ def _startup() -> None:
 app.include_router(router, prefix="/api")
 app.include_router(workflow_router, prefix="/api")
 app.include_router(learning_router, prefix="/api")
+app.include_router(alerts_router, prefix="/api")
+app.include_router(announcements_router, prefix="/api")
 
 
 @app.get("/")

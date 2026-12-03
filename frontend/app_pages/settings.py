@@ -3,7 +3,7 @@ import streamlit as st
 from components import api
 
 cfg = api.get("/config")
-t1, t2, t3 = st.tabs(["AI provider", "Data and processing", "Application"])
+t1, t2, t3, t4 = st.tabs(["AI provider", "Data and processing", "Application", "SAP connection"])
 with t1:
     st.write(f"Active mode: **{cfg['ai_active']}** (configured: {cfg['ai_mode']}) · API key configured: **{cfg['api_key_configured']}**")
     st.caption("Mock mode needs no key and makes no external calls. The key is held in the API process memory only; it is never stored or shown.")
@@ -39,3 +39,12 @@ with t3:
     h = cfg["database"]
     (st.success if h["ok"] else st.error)(f"Database: {h['backend']} · {'healthy' if h['ok'] else h.get('error')}", icon=":material/database:")
     st.json({k: v for k, v in cfg.items() if k != "database"})
+with t4:
+    sap = api.get("/sap/status")
+    st.info(f"Adapter: **{sap['adapter']}** · Live connection: **{'yes' if sap['live'] else 'no (demo)'}**", icon=":material/cable:")
+    st.caption(sap["note"])
+    with st.container(horizontal=True):
+        for f in sap["feeds"]:
+            st.metric(f["feed"], f["records"], border=True)
+    st.caption("The pipeline reads SAP data only through this adapter interface, so swapping in a live S/4HANA adapter "
+               "needs no change to detection, matching or calculation.")

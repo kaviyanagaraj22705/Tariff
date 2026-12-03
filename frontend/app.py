@@ -11,6 +11,10 @@ if "reviewer" not in st.session_state:
 PAGES = [
     ("app_pages/dashboard.py", "Executive dashboard", ":material/dashboard:",
      "Portfolio KPIs and charts computed live from database records."),
+    ("app_pages/alerts.py", "Alerts", ":material/notifications_active:",
+     "What needs attention now: approvals, unsent claims, silent suppliers, closing windows, new price indicators."),
+    ("app_pages/announcements.py", "Government announcements", ":material/account_balance:",
+     "Official US CBP / Federal Register tariff-refund announcements matched to our suppliers, materials and invoices."),
     ("app_pages/documents.py", "Document management", ":material/folder_open:",
      "View sample and uploaded documents, inspect extraction results and errors, upload and reprocess."),
     ("app_pages/tariff.py", "Tariff detection", ":material/search_insights:",
@@ -43,17 +47,25 @@ with st.sidebar:
             "how much of it **your company** can claim back.\n\n"
             "**Steps**\n"
             "1. Type your **name** above (needed to approve or reject).\n"
-            "2. **Dashboard**: see the total potential recovery.\n"
-            "3. **Tariff detection** and **Contract intelligence**: see where duties were charged and what the "
+            "2. **Dashboard**: see the recovery funnel (potential, approved, credited, outstanding).\n"
+            "3. **Alerts**: what needs attention now (approvals, unsent claims, silent suppliers, closing windows, "
+            "new price indicators, government announcements). Alerts only tell you where to look.\n"
+            "4. **Government announcements**: press **Refresh** to read official US sources (Federal Register; paste a "
+            "CBP CSMS URL to add one). Each alert shows the source, the conditions and the matching suppliers, "
+            "materials and invoices. Mark it **Relevant**, **Needs info** or **Dismiss**. A match means "
+            "*maybe in scope*, never *eligible* or *refund received*.\n"
+            "5. **Tariff detection** and **Contract intelligence**: see where duties were charged and what the "
             "contract says. Hidden or suspected items are only hints.\n"
-            "4. **Refund matching**: see which invoice each supplier refund belongs to.\n"
-            "5. **Claim review**: open a claim, read the evidence, then **Approve**, **Edit** or **Reject**. "
+            "6. **Refund matching**: see which invoice each supplier refund belongs to.\n"
+            "7. **Claim review**: open a claim, read the evidence, then **Approve**, **Edit** or **Reject**. "
             "Nothing goes to a supplier without your approval.\n"
-            "6. **Recovery ledger**: after approval, mark as sent (simulated), record the supplier reply and "
+            "8. **Recovery ledger**: after approval, mark as sent (simulated), record the supplier reply and "
             "the credit note received.\n"
-            "7. **Feedback**: your corrections teach the app. **Settings**: AI on/off, reprocess or reset.\n\n"
-            "**Good to know:** amounts are calculated by fixed rules, never by AI. Data here is sample data and "
-            "no real emails are sent.")
+            "9. **Feedback**: your corrections teach the app. **Settings**: AI provider, reprocess or reset, and the "
+            "**SAP connection** tab (simulated feed).\n\n"
+            "**Good to know:** amounts are calculated by fixed rules, never by AI. Government announcements come "
+            "from official sources only; the *synthetic sample* switch adds clearly labelled test notices. Data here is "
+            "sample data, SAP is simulated, and no real emails are sent.")
 
 st.title(page.title, icon=page.icon)
 page.run()

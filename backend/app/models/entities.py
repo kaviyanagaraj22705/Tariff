@@ -358,3 +358,39 @@ class AuditLog(Base):
     entity_type: Mapped[str] = mapped_column(String(40))
     entity_id: Mapped[str] = mapped_column(String(60))
     details: Mapped[dict | None] = mapped_column(JSON)
+
+
+# ---------------------------------------------------------------- US government announcement monitoring
+class GovAnnouncement(Base, TimestampMixin):
+    """An official US government announcement (CBP CSMS / Federal Register). One row per (source, external_id)."""
+    __tablename__ = "gov_announcements"
+    __table_args__ = (UniqueConstraint("source", "external_id"),)
+    ann_id: Mapped[str] = mapped_column(String(30), primary_key=True)  # ANN-<hash>, stable across refreshes
+    source: Mapped[str] = mapped_column(String(30), index=True)  # FEDERAL_REGISTER | CBP_CSMS | SAMPLE_FIXTURE
+    external_id: Mapped[str] = mapped_column(String(80))  # FR document number / CSMS number / fixture id
+    title: Mapped[str] = mapped_column(String(500))
+    url: Mapped[str] = mapped_column(String(600))
+    published_date: Mapped[date | None] = mapped_column(Date)
+    text: Mapped[str] = mapped_column(Text)
+    content_hash: Mapped[str] = mapped_column(String(64))
+    extraction_method: Mapped[str | None] = mapped_column(String(30))  # rules | openrouter+grounding | claude+grounding
+    is_refund_related: Mapped[bool] = mapped_column(Boolean, default=False)
+    programmes: Mapped[list] = mapped_column(JSON, default=list)  # extracted refund programmes (grounded)
+
+
+class AnnouncementAlert(Base, TimestampMixin):
+    """Potentially affected supplier for one programme of one announcement. NOT an eligibility decision."""
+    __tablename__ = "announcement_alerts"
+    __table_args__ = (UniqueConstraint("dedupe_key"),)
+    alert_id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    ann_id: Mapped[str] = mapped_column(ForeignKey("gov_announcements.ann_id"), index=True)
+    programme_idx: Mapped[int] = mapped_column(Integer, default=0)
+    supplier_id: Mapped[str] = mapped_column(String(20), index=True)
+    dedupe_key: Mapped[str] = mapped_column(String(120))  # ann_id|programme_idx|supplier_id
+    strength: Mapped[str] = mapped_column(String(10))  # STRONG (country + HTS) | POSSIBLE (one basis)
+    match_basis: Mapped[list] = mapped_column(JSON, default=list)
+    matched_records: Mapped[dict] = mapped_column(JSON, default=dict)  # materials / purchase_orders / invoices
+    status: Mapped[str] = mapped_column(String(20), default="NEW", index=True)  # NEW|RELEVANT|DISMISSED|NEEDS_INFO
+    reviewer: Mapped[str | None] = mapped_column(String(80))
+    review_note: Mapped[str | None] = mapped_column(Text)
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime)

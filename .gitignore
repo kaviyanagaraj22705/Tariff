@@ -7,3 +7,6 @@ generated/claims/*
 generated/reports/*
 !generated/**/.gitkeep
 .pytest_cache/
+
+# generated demo recordings (large, regenerable with demo/record_*.py)
+demo/output/

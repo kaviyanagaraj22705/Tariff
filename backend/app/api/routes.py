@@ -110,3 +110,16 @@ def documents(doc_type: str | None = None, db: Session = Depends(dbs.get_db)) ->
 @router.get("/evaluation")
 def evaluation(db: Session = Depends(dbs.get_db)) -> dict:
     return evaluate(db)
+
+
+@router.get("/sap/status")
+def sap_status() -> dict:
+    """What the SAP adapter currently serves. Honest: this is the MOCK adapter reading exported files, not a live SAP."""
+    from backend.app.adapters.mock_sap.adapter import MockSAPAdapter
+    a = MockSAPAdapter()
+    feeds = {"Suppliers": a.get_suppliers, "Materials": a.get_materials, "Purchase orders": a.get_purchase_orders,
+             "PO items": a.get_purchase_order_items, "Supplier invoices": a.get_invoices,
+             "Goods receipts": a.get_goods_receipts, "Credit notes": a.get_credit_notes}
+    return dict(adapter=a.name, live=False,
+                note="Simulated SAP feed from CSV/JSON files. A real S/4HANA adapter implements the same interface.",
+                feeds=[dict(feed=k, records=len(fn())) for k, fn in feeds.items()])
